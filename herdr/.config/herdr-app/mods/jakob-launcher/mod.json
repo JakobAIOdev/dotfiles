@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Project Launcher",
+  "overlay": { "kind": "dialog", "width": 560, "height": 440 },
+  "palette": [
+    { "title": "Open Project", "command": "mod.open", "args": { "name": "jakob-launcher" }, "words": "launch project workspace vintrack profile repo" }
+  ]
+}

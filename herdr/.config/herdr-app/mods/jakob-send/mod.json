@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Send to Claude",
+  "overlay": { "kind": "dialog", "width": 700, "height": 560 },
+  "palette": [
+    { "title": "Send Terminal Output to Claude", "command": "mod.open", "args": { "name": "jakob-send" }, "words": "error output explain fix claude send stacktrace failing test" }
+  ]
+}

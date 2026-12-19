@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Ports",
+  "overlay": { "kind": "dialog", "width": 620, "height": 480 },
+  "palette": [
+    { "title": "Show Listening Ports", "command": "mod.open", "args": { "name": "jakob-ports" }, "words": "port lsof kill localhost" }
+  ]
+}

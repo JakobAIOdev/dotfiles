@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Agent Dashboard",
+  "overlay": { "kind": "dialog", "width": 760, "height": 520 },
+  "palette": [
+    { "title": "Agent Dashboard", "command": "mod.open", "args": { "name": "jakob-agents" }, "words": "claude codex sessions context tokens" }
+  ]
+}

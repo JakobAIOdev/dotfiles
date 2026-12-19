@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Worktrees",
+  "overlay": { "kind": "dialog", "width": 620, "height": 440 },
+  "palette": [
+    { "title": "New Agent in Worktree", "command": "mod.open", "args": { "name": "jakob-worktree" }, "words": "git worktree branch claude codex agent isolate parallel" }
+  ]
+}

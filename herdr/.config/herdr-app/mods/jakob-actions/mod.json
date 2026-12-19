@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Project Actions",
+  "overlay": { "kind": "popup", "at": "top", "offset": 80, "width": 560, "height": 0.7 },
+  "palette": [
+    { "title": "Project Actions", "command": "mod.open", "args": { "name": "jakob-actions" }, "words": "run script npm pnpm make go test docker compose" }
+  ]
+}

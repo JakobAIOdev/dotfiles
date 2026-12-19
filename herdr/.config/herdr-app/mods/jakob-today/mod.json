@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Today",
+  "overlay": { "kind": "dialog", "width": 760, "height": 540 },
+  "palette": [
+    { "title": "Today", "command": "mod.open", "args": { "name": "jakob-today" }, "words": "morning overview standup briefing summary" }
+  ]
+}

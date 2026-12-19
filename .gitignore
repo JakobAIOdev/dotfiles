@@ -14,3 +14,7 @@
 **/.ruby-lsp/
 **/logs/
 **/nvim.log
+
+# Herdr writes editor typings into mod folders
+herdr/.config/herdr-app/mods/*/gpui-kit.d.ts
+herdr/.config/herdr-app/mods/*/jsconfig.json

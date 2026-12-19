@@ -1,0 +1,146 @@
+{
+  "groups": [
+    {
+      "title": "Agents",
+      "items": [
+        {
+          "key": "y",
+          "label": "Today overview",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-today"
+          }
+        },
+        {
+          "key": "a",
+          "label": "Waiting agent",
+          "action": "jakob-bar.attention"
+        },
+        {
+          "key": "c",
+          "label": "New Claude",
+          "action": "jakob-bar.claude"
+        },
+        {
+          "key": "x",
+          "label": "New Codex",
+          "action": "jakob-bar.codex"
+        },
+        {
+          "key": "d",
+          "label": "Agent dashboard",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-agents"
+          }
+        },
+        {
+          "key": "w",
+          "label": "Agent in worktree",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-worktree"
+          }
+        },
+        {
+          "key": "h",
+          "label": "Handoff",
+          "action": "jakob-bar.handoff"
+        },
+        {
+          "key": "n",
+          "label": "Continue from handoff",
+          "action": "jakob-bar.resume"
+        }
+      ]
+    },
+    {
+      "title": "Project",
+      "items": [
+        {
+          "key": "o",
+          "label": "Open project",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-launcher"
+          }
+        },
+        {
+          "key": "r",
+          "label": "Project actions",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-actions"
+          }
+        },
+        {
+          "key": "g",
+          "label": "Lazygit",
+          "action": "jakob-bar.lazygit"
+        },
+        {
+          "key": "i",
+          "label": "CI / PR",
+          "action": "jakob-bar.ci"
+        },
+        {
+          "key": "e",
+          "label": "Send output to Claude",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-send"
+          }
+        }
+      ]
+    },
+    {
+      "title": "Services",
+      "items": [
+        {
+          "key": "p",
+          "label": "Ports",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-ports"
+          }
+        },
+        {
+          "key": "k",
+          "label": "Docker",
+          "action": "mod.open",
+          "args": {
+            "name": "jakob-docker"
+          }
+        }
+      ]
+    },
+    {
+      "title": "View",
+      "items": [
+        {
+          "key": "z",
+          "label": "Zen",
+          "action": "jakob-bar.zen"
+        },
+        {
+          "key": "m",
+          "label": "Cycle density",
+          "action": "jakob-bar.density"
+        },
+        {
+          "key": "t",
+          "label": "Theme (Settings > Look)",
+          "action": "app.settings",
+          "args": {
+            "section": "look"
+          }
+        },
+        {
+          "key": "s",
+          "label": "Settings",
+          "action": "app.settings"
+        }
+      ]
+    }
+  ]
+}

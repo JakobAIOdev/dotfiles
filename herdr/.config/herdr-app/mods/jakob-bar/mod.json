@@ -1,0 +1,55 @@
+{
+  "place": "none",
+  "palette": [
+    {
+      "title": "Toggle Zen Mode",
+      "command": "jakob-bar.zen",
+      "words": "focus distraction free hide sidebar"
+    },
+    {
+      "title": "Cycle Density",
+      "command": "jakob-bar.density",
+      "words": "compact comfortable minimal spacing"
+    },
+    {
+      "title": "Density: Compact",
+      "command": "jakob-bar.compact",
+      "words": "laptop dense"
+    },
+    {
+      "title": "Density: Comfortable",
+      "command": "jakob-bar.comfortable",
+      "words": "spacious rounded external display"
+    },
+    {
+      "title": "Density: Minimal",
+      "command": "jakob-bar.minimal",
+      "words": "borderless focus"
+    },
+    {
+      "title": "Jump to Waiting Agent",
+      "command": "jakob-bar.attention",
+      "words": "blocked done claude attention"
+    },
+    {
+      "title": "Open Lazygit Beside Pane",
+      "command": "jakob-bar.lazygit",
+      "words": "git"
+    },
+    {
+      "title": "Open CI / Pull Request",
+      "command": "jakob-bar.ci",
+      "words": "github ci checks pr pull request actions"
+    },
+    {
+      "title": "Handoff: Write Note for Fresh Session",
+      "command": "jakob-bar.handoff",
+      "words": "context compact handoff summary new session"
+    },
+    {
+      "title": "Handoff: Continue in Fresh Session",
+      "command": "jakob-bar.resume",
+      "words": "handoff resume continue new claude"
+    }
+  ]
+}
