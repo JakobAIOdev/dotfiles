@@ -3,7 +3,7 @@
 set -euo pipefail
 
 REPO="${DOTFILES_DIR:-$HOME/dotfiles}"
-PACKAGES=(bin ghostty git mise nvim starship zsh)
+PACKAGES=(bin ghostty git mise nvim starship zsh herdr claude-hooks)
 
 usage() {
   cat <<'EOF'

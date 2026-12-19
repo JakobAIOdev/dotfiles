@@ -4,7 +4,7 @@ set -euo pipefail
 
 DOTFILES_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
 BACKUP_ROOT="${XDG_STATE_HOME:-$HOME/.local/state}/dotfiles/backups/$(date +%Y%m%d-%H%M%S)"
-PACKAGES=(bin ghostty git mise nvim starship zsh)
+PACKAGES=(bin ghostty git mise nvim starship zsh herdr claude-hooks)
 
 info() {
   printf '\033[1;34m::\033[0m %s\n' "$1"
@@ -58,7 +58,15 @@ while IFS= read -r file; do
   backup_file "$relative"
 done < <(find "$DOTFILES_DIR/zsh" -type f -print)
 
-mkdir -p -- "$HOME/.config/zsh"
+# Herdr and Claude Code hooks: back up individual files only. Herdr keeps app state
+# (settings.json, shipped mods and layouts) beside them, so whole folders stay in place.
+for package in herdr claude-hooks; do
+  while IFS= read -r file; do
+    backup_file "${file#"$DOTFILES_DIR/$package/"}"
+  done < <(find "$DOTFILES_DIR/$package" -type f -print)
+done
+
+mkdir -p -- "$HOME/.config/zsh" "$HOME/.config/herdr-app/mods" "$HOME/.claude/hooks"
 
 info "linking dotfiles"
 stow --dir="$DOTFILES_DIR" --target="$HOME" --restow "${PACKAGES[@]}"

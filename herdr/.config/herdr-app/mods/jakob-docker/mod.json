@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Docker",
+  "overlay": { "kind": "dialog", "width": 680, "height": 500 },
+  "palette": [
+    { "title": "Docker Containers", "command": "mod.open", "args": { "name": "jakob-docker" }, "words": "docker compose container logs restart" }
+  ]
+}

@@ -11,7 +11,7 @@ edits the tracked repository files directly.
 
 | Area | Tools |
 |---|---|
-| Terminal | Ghostty |
+| Terminal | Ghostty, Herdr (agent workspace) |
 | Editor | Neovim 0.12, lazy.nvim, Tree-sitter, Mason, Snacks |
 | Shell | Zsh, Starship, fzf, zoxide |
 | Runtime management | Mise |
@@ -67,8 +67,10 @@ Edit both copies before using them. Never commit credentials or access tokens.
 ```text
 dotfiles/
 ├── bin/        # dotfiles helper command
+├── claude-hooks/ # ~/.claude/hooks used by the Herdr mods
 ├── ghostty/    # ~/.config/ghostty
 ├── git/        # portable Git preferences
+├── herdr/      # ~/.config/herdr-app (layout, themes, keys, mods)
 ├── mise/       # ~/.config/mise
 ├── nvim/       # ~/.config/nvim
 ├── scripts/    # repository checks
@@ -107,6 +109,7 @@ Run `dotfiles check` before committing. The same check runs in GitHub Actions.
 - [Zsh cheatsheet](zsh/.config/zsh/CHEATSHEET.md)
 - [Ghostty learning guide](docs/GHOSTTY.md)
 - [Mise learning guide](docs/MISE.md)
+- [Herdr setup](docs/HERDR.md)
 
 ## Secrets
 

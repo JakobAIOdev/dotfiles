@@ -1,0 +1,8 @@
+{
+  "place": "none",
+  "title": "Leader Menu",
+  "overlay": { "kind": "dialog", "width": 520, "height": 360 },
+  "palette": [
+    { "title": "Leader Menu", "command": "mod.open", "args": { "name": "jakob-leader" }, "words": "which key shortcuts help leader" }
+  ]
+}
